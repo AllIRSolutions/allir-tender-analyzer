@@ -1,0 +1,13 @@
+{
+  "name": "allir-tender-analyzer",
+  "version": "1.0.0",
+  "description": "South African Government Tender Analyzer — Scans eTenders.gov.za, scores relevance, matches CIDB grades, identifies IT/construction opportunities. Built by AllIR Solutions.",
+  "author": "AllIR Solutions",
+  "homepage": "https://github.com/AllIRSolutions/allir-tender-analyzer",
+  "license": "MIT",
+  "keywords": ["tenders", "south-africa", "government", "procurement", "construction", "IT"],
+  "capabilities": {
+    "commands": true,
+    "skills": true
+  }
+}
